@@ -1,0 +1,15 @@
+module.exports = {
+  User: require('./User'),
+  Broker: require('./Broker'),
+  PropertyCategory: require('./PropertyCategory'),
+  Property: require('./Property'),
+  PropertyImage: require('./PropertyImage'),
+  Enquiry: require('./Enquiry'),
+  LeadActivity: require('./LeadActivity'),
+  SiteVisit: require('./SiteVisit'),
+  Favorite: require('./Favorite'),
+  Testimonial: require('./Testimonial'),
+  Notification: require('./Notification'),
+  AuditLog: require('./AuditLog'),
+  RefreshToken: require('./RefreshToken'),
+};
